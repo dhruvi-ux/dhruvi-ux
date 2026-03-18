@@ -111,6 +111,7 @@
 
 | Certification | Issuer | Date |
 |---|---|---|
+| Deloitte - Cyber Job Simulation | Deloitte. | Mar 2026 |
 | Software Engineering Job Simulation | JPMorgan Chase & Co. | Mar 2026 |
 | Microsoft Azure AI Essentials: Workloads & ML on Azure | LinkedIn Learning | Feb 2026 |
 | Introduction to Responsible AI Use and Design | Alison | Nov 2025 |
